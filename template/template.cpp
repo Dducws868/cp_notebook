@@ -101,9 +101,9 @@ int main() {
     return 0;
 }
 /* STUFF YOU SHOULD LOOK FOR:
- * remember, observation, property, structure of solution
+ * remember, observation, property, structure of solution, transform the problem/statement
  * don't get stuck on one approach, switch case until it's obvious
  * do sth instead of nothing or stay organised
  * int overflow, array bounds, checking logic carefully
- * special cases?
+ * special cases? idx?
  */
